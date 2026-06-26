@@ -1,0 +1,57 @@
+# Generated outputs
+outputs/
+logs/
+*.log
+
+# Large models and reproducible data
+data/model/
+models/
+*.ply
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy
+
+# Images and videos
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.avi
+
+# But keep demo GIFs in the repository
+!demos/*.gif
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.conda/
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.so
+*.o
+*.a
