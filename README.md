@@ -32,13 +32,13 @@ This repository contains the full pipeline for reproducing cross-scene object in
 
 Used to generate the merged Gaussian model from raw data.
 
-| Script | Purpose |
-|--------|---------|
-| `tools/make_grabcut_masks.py` | Generate coarse masks as SAM2 prompt source |
-| `tools/make_sam2_masks_from_prompts.py` | Generate high-quality multi-view masks with SAM2 |
-| `tools/prune_gaussians_by_masks.py` | Center-projection voting baseline to extract object Gaussians |
-| `tools/merge_gaussian_scenes.py` | Transform and merge object Gaussians into main scene |
-| `tools/export_colmap_cameras.py` | Export COLMAP cameras to JSON/NPZ |
+| Script                                    | Purpose                                                       |
+| ----------------------------------------- | ------------------------------------------------------------- |
+| `tools/make_grabcut_masks.py`           | Generate coarse masks as SAM2 prompt source                   |
+| `tools/make_sam2_masks_from_prompts.py` | Generate high-quality multi-view masks with SAM2              |
+| `tools/prune_gaussians_by_masks.py`     | Center-projection voting baseline to extract object Gaussians |
+| `tools/merge_gaussian_scenes.py`        | Transform and merge object Gaussians into main scene          |
+| `tools/export_colmap_cameras.py`        | Export COLMAP cameras to JSON/NPZ                             |
 
 See `preprocessing/README_zh.md` and `preprocessing/docs/` for detailed Chinese documentation.
 
@@ -60,8 +60,8 @@ Replace the config filename with `kitchen_truck_jelly_dbscan_rot180.json` or `ki
 
 Three material simulations rendered from the same initial state.
 
-| Metal | Jelly | Sand |
-|:-----:|:-----:|:----:|
+|               Metal               |               Jelly               |              Sand              |
+| :-------------------------------: | :-------------------------------: | :-----------------------------: |
 | ![Metal demo](demos/metal_demo.gif) | ![Jelly demo](demos/jelly_demo.gif) | ![Sand demo](demos/sand_demo.gif) |
 
 ## Environment Setup
@@ -71,8 +71,8 @@ The following steps have been tested on Ubuntu 20.04/22.04 with CUDA 11.8. You n
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
-cd submission_workspace
+git clone https://github.com/XzyBjs/PhysGaussian.git
+cd PhysGaussian
 ```
 
 ### 2. Create and activate the conda environment
@@ -139,11 +139,11 @@ python gs_simulation.py \
 
 ### 1. Download the model data
 
-| Item | Content |
-|------|---------|
-| File | `kitchen_plus_truck_stack_dozer_negy_s032_model.tar.gz` |
+| Item | Content                                                            |
+| ---- | ------------------------------------------------------------------ |
+| File | `kitchen_plus_truck_stack_dozer_negy_s032_model.tar.gz`          |
 | Link | https://pan.sjtu.edu.cn/web/share/a2e23e480ddc6e4ac0ff8f815ba5f081 |
-| Code | `dvhp` |
+| Code | `dvhp`                                                           |
 
 After downloading, you will get the archive:
 

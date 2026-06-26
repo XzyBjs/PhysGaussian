@@ -71,8 +71,8 @@ python gs_simulation.py \
 ### 1. 克隆仓库
 
 ```bash
-git clone <你的仓库地址>
-cd submission_workspace
+git clone https://github.com/XzyBjs/PhysGaussian.git
+cd PhysGaussian
 ```
 
 ### 2. 创建并激活 conda 环境
